@@ -1,0 +1,31 @@
+{
+  "schema": "apex-package/1",
+  "name": "pyfolio-tearsheets",
+  "title": "Pyfolio Tear Sheets",
+  "version": "0.1.0",
+  "description": "Bounded data-only TypeScript pyfolio-style tear sheet core for returns-based performance stats, top drawdowns, monthly returns, and yearly returns. Verified against pyfolio-reloaded 0.9.9 vectors. Plots excluded.",
+  "license": "Apache-2.0",
+  "source_reference": {
+    "name": "pyfolio-reloaded",
+    "module": "pyfolio",
+    "version": "0.9.9",
+    "license": "Apache-2.0",
+    "choice_reason": "Maintained fork installs cleanly on modern Python and exposes the required pyfolio returns API; legacy pyfolio 0.9.2 is unmaintained.",
+    "method": "Behavioral reference via public/runtime API output vectors; source files were not directly opened or copied for implementation logic."
+  },
+  "data_only": true,
+  "safe_for_agents": true,
+  "requires_secrets": false,
+  "contains_secrets": false,
+  "public_endpoints_only": true,
+  "capability": "portfolio.performance-tearsheet",
+  "entrypoints": ["README.md", "skill.md", "src/tearsheet.mjs"],
+  "files": ["README.md", "LICENSE", "package.json", "skill.md", "apex-package.json", "src/tearsheet.mjs", "src/manifest.json", "scripts/generate_vectors.py", "scripts/compare-vectors.mjs", "tests/tearsheet.test.mjs", "test_vectors/pyfolio_tearsheets_vectors.json"],
+  "blocked_uses": ["plot rendering", "live data fetch", "broker connection", "wallet access", "private balance access", "order execution", "user supplied code execution"],
+  "verification": {
+    "vector_count": 12,
+    "matched_vectors": 12,
+    "match_rate": 1.0,
+    "tolerance": "relative 1e-9"
+  }
+}

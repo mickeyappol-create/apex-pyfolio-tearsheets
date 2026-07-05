@@ -1,0 +1,19 @@
+{
+  "name": "apex-pyfolio-tearsheets",
+  "version": "0.1.0",
+  "description": "Data-only pyfolio-style tear sheet metrics verified against pyfolio-reloaded vectors",
+  "main": "src/tearsheet.mjs",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "compare": "node scripts/compare-vectors.mjs",
+    "build": "node --check src/tearsheet.mjs && node --check scripts/compare-vectors.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module"
+}

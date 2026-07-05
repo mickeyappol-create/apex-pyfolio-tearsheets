@@ -1,0 +1,19 @@
+{
+  "schema": "apex-pyfolio-tearsheets-manifest/0.1.0",
+  "name": "pyfolio-tearsheets",
+  "license": "Apache-2.0",
+  "reference": {
+    "library": "pyfolio-reloaded",
+    "module": "pyfolio",
+    "version": "0.9.9",
+    "license": "Apache-2.0"
+  },
+  "input_contract": {
+    "returns": "array of {date: YYYY-MM-DD, return: finite decimal}",
+    "periods_per_year": 252,
+    "max_observations": 10000
+  },
+  "outputs": ["performance_stats", "drawdown_table", "monthly_returns", "yearly_returns"],
+  "excluded": ["plots", "positions", "transactions", "benchmark fetch", "live data"],
+  "not_checked": ["plot_rendering", "live_market_data", "positions_transactions_roundtrip"]
+}

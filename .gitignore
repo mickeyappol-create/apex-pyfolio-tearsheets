@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
